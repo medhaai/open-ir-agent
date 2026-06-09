@@ -1,0 +1,6 @@
+{
+  "provider": "claude",
+  "model": "claude-sonnet-4",
+  "use_case": "long-form finance writing and analysis",
+  "review_required": true
+}

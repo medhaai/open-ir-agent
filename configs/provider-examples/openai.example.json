@@ -1,0 +1,6 @@
+{
+  "provider": "openai",
+  "model": "gpt-4.1",
+  "use_case": "general-purpose CFO assistant",
+  "review_required": true
+}
